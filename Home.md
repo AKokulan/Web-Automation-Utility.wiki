@@ -11,4 +11,6 @@ Follow the below steps to use the utility
 
 4.Define the actions in the excel (excel it attached for you)
 
-5.run the swau.exe file
+5.run "main" file
+
+Note:not able to attach the .exe file due the storage limit.
